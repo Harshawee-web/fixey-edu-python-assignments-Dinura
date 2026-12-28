@@ -2,7 +2,7 @@ print("")
 print("")
 
 print("==========================================================")
-print(" STUDENT PROFILE ")
+print(" STUDENT PROFILE ") 
 print("==========================================================") 
 
 name = "Dinura"
