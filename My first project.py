@@ -6,9 +6,9 @@ print(" STUDENT PROFILE ")
 print("==========================================================")
 
 name = "Dinura"
-age = 16 
+age = 13
 school = "Nalanda college"
-grade = 16
+grade = 9
 favourite = "Robotics"
 
 print("Name", name)
