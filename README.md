@@ -7,4 +7,7 @@ This is my first GitHub project.
 ## About Me 
 - Name: Dinura
 - Grade: 9
-- School: Nalanda college  
+- School: Nalanda college
+- favorite sport: Chess
+- hobby: Robotics
+- programing language: python  
