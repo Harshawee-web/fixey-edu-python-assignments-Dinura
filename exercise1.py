@@ -1,3 +1,29 @@
+# print("")
+# print("")
+
+# Marks = ()
+
+# Marks = float(input("Enter marks (Example - XXX.XX): "))
+
+# if Marks > 100:
+#     print("Invalid marks")
+
+# elif Marks < 0:
+#     print("Invalid marks")
+
+# elif Marks >= 75:
+#     print("A")
+
+# elif Marks >= 65:
+#     print("B")
+
+# elif Marks >= 50:
+#     print("c")
+
+# elif Marks >= 35:
+#     print("s")
+
+
 print("")
 print("")
 
@@ -12,19 +38,19 @@ elif Marks < 0:
     print("Invalid marks")
 
 elif Marks >= 75:
-    print("A")
+    print("A (Very Good)")
 
 elif Marks >= 65:
-    print("B")
+    print("B (Good)")
 
 elif Marks >= 50:
-    print("c")
+    print("c (Average)")
 
 elif Marks >= 35:
-    print("s")
+    print("s (Below average)")
 
 else:
-    print("W")
+    print("W (Redo)")
 
 print()
 print()
