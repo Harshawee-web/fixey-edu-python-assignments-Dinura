@@ -31,8 +31,8 @@ if Colour == "red":
 elif Colour == "yellow":
     print("GET READY🟡")
 
-elif Colour == "green🟢":
-    print("GO")
+elif Colour == "green":
+    print("GO🟢")
 
 else:
     print("Invalid colour")
