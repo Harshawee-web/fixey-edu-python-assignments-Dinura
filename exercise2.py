@@ -248,10 +248,60 @@
 
 
 
+# print("")
+# print("")
+# print("---------------------------------------- DINURA BANK (DB) ----------------------------------------")
+ 
+# PIN = input("Enter your PIN: ") # lets the user enter PIN and saves it in the variable.
+
+
+# if PIN == "1234": # Checks if the entered PIN is corrrect.
+#     print("Welcome! Your balance is Rs. 25000")
+    
+# else:
+#     print("Error : Incorrect PIN") 
+#     print()
+#     exit() # If PIN is incorrct the program stops.
+
+# print("")
+
+# Balance = 25000 # variable stores account balance.
+
+# while Balance > 0:
+#     amount = int(input("Enter withdrawl amount Rs. ")) 
+#  # lets the user enter withdrawl amount and saves it in the variable.
+
+#     if amount <=0:
+#         print("The amount must be greater than 0.") # The withdrawl amount must be greater than 0.
+
+#     elif amount >25000:
+#         print("maximum withdrawal amount is Rs. 25000.") # The maximum withdrawl amount is Rs. 25000.
+
+#     elif amount % 100 !=0:
+#         print("The amount must be mutiple of Rs. 100.") # The withdrawl amount must be mutiple of Rs. 100.
+
+#     elif amount > Balance:
+#         print("Insufficent balance") # The amount can not be grater than the Balance.
+
+#     else:
+#         Balance = Balance - amount # the balance is subtracted by the withdrawl amount.
+                                
+#         print("Withdrawal aproved!")
+#         print("Please collect your cash")
+#         print(f"Remaining balance:Rs. {Balance}") # And the remaining balance is print.
+
+# print()
+# print("--------------------------------------------------------------------------------------------------")
+# print()
+
+
+
+
+
 print("")
 print("")
 print("---------------------------------------- DINURA BANK (DB) ----------------------------------------")
- 
+
 PIN = input("Enter your PIN: ") # lets the user enter PIN and saves it in the variable.
 
 
@@ -290,6 +340,7 @@ while Balance > 0:
         print("Please collect your cash")
         print(f"Remaining balance:Rs. {Balance}") # And the remaining balance is print.
 
-print()
-print("--------------------------------------------------------------------------------------------------")
-print()
+        print()
+        print("--------------------------------------------------------------------------------------------------")
+        print()
+        exit()
