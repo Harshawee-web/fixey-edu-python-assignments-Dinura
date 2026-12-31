@@ -52,6 +52,53 @@
 # print("----------------------------------------------------------------------------------------------------------------")
 # print()
 
+
+
+# print("")
+# print("")
+# print("---------------------------------------- DINURA BANK (DB) ----------------------------------------")
+ 
+# PIN = input("Enter your PIN: ")
+
+
+# if PIN == "1234":
+#     print("Welcome! Your balance is Rs. 25000")
+    
+# else:
+#     print("Error : Incorrect PIN")
+    
+# print("")
+
+# Balance = 25000
+
+# while Balance > 0:
+#     amount = int(input("Enter withdrawl amount Rs. "))
+
+#     if amount <=0:
+#         print("The amount must be greater than 0.")
+
+#     elif amount >25000:
+#         print("maximum withdrawal amount is Rs. 25000.")
+
+#     elif amount % 100 !=0:
+#         print("The amount must be mutiple of Rs. 25000.")
+
+#     elif amount > Balance:
+#         print("Insufficent balance")
+
+#     else:
+#         Balance = Balance - amount
+
+#         print("Withdrawal aproved!")
+#         print("Please collect your cash")
+#         print(f"Remaining balance:Rs. {Balance}")
+
+# print()
+# print("--------------------------------------------------------------------------------------------------")
+# print()
+
+
+
 print("")
 print("")
 print("---------------------------------------- DINURA BANK (DB) ----------------------------------------")
@@ -64,7 +111,9 @@ if PIN == "1234":
     
 else:
     print("Error : Incorrect PIN")
-    
+    print()
+    exit()
+
 print("")
 
 Balance = 25000
